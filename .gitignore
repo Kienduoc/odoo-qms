@@ -1,0 +1,5 @@
+addons/_src/
+backups/
+node_modules/
+__pycache__/
+*.pyc

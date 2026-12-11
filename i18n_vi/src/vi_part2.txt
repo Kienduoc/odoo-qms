@@ -1,0 +1,222 @@
+230|Giai đoạn kết thúc
+231|Thông tin thêm
+232|Thu gọn trong Kanban
+233|Hoạt động sắp tới
+234|Thứ tự hiển thị trong danh sách hành động.
+235|Xem tổng quan mọi hành động trong hệ thống, sắp xếp theo các tiêu chí.
+236|Hành động tức thời
+237|Cơ hội cải tiến
+238|Đang thực hiện
+239|Hoạt động quá hạn
+240|Thấp
+241|Báo cáo hành động
+242|Phân tích hệ thống quản lý
+243|Hành động của tôi
+244|Hoạt động của tôi
+245|Hành động tôi theo dõi
+246|Mới
+247|Bình thường
+248|Ngày mở
+249|Chờ xử lý
+250|Hành động phòng ngừa
+251|Mức ưu tiên
+252|Số tham chiếu
+253|Nhắc hành động: \"{{object.name}}\"
+254|Nhắc người phụ trách
+255|Loại phản hồi
+256|Người phụ trách
+257|Số tham chiếu mẫu
+258|Thứ tự
+259|Hiện mọi bản ghi có ngày hành động kế tiếp trước hôm nay
+260|Giai đoạn
+261|Tên giai đoạn
+262|Các giai đoạn
+263|Giai đoạn bắt đầu
+264|Chủ đề
+265|Tên nhãn đã tồn tại!
+266|Nhãn
+267|Giai đoạn công việc
+268|Giai đoạn này được thu gọn trong Kanban khi không có bản ghi nào để hiển thị.
+269|Hoạt động hôm nay
+270|Tin nhắn chưa đọc
+271|Không thể đưa hành động về giai đoạn dự thảo
+272|{{object.name}}
+273|Số cuộc đánh giá
+274|<p>Xin chào,</p>\n\n<p>\nCuộc đánh giá <t t-out=\"object.name\"/> sẽ diễn ra sau 1 tuần.\nVui lòng hoàn thiện danh mục kiểm tra và gửi cho bên được đánh giá:\n\n<a t-att-href=\"object.get_action_url()\">Liên kết</a>\n</p>\n\n<p>\nCảm ơn.<span data-o-mail-quote=\"1\">\n--\nOdoo\n</span></p>\n            \n        
+275|<p>Xin chào,</p>\n\n<p>\nCuộc đánh giá <t t-out=\"object.name\"/> sẽ diễn ra sau 2 tuần.\nVui lòng chuẩn bị danh mục kiểm tra:\n\n<a t-att-href=\"object.get_action_url()\">Liên kết</a>\n</p>\n\n<p>\nCảm ơn.<span data-o-mail-quote=\"1\">\n--\nOdoo\n</span></p>\n            \n        
+276|<strong>Báo cáo đánh giá</strong>
+277|<strong>Cơ hội cải tiến:</strong>
+278|<strong>Sự không phù hợp:</strong>
+279|<strong>Điểm cần cải thiện:</strong>
+280|<strong>Điểm mạnh:</strong>
+281|<strong>Danh mục kiểm tra</strong>
+282|Đánh giá
+283|Trưởng đoàn đánh giá
+284|Đã kết thúc đánh giá
+285|Báo cáo đánh giá
+286|Bên được đánh giá
+287|Bên được đánh giá:
+288|Đánh giá viên
+289|Đánh giá viên:
+290|Chọn cuộc đánh giá
+291|Cuộc đánh giá đã kết thúc
+292|Ngày kết thúc
+293|Nhận xét
+294|Bảo mật:
+295|Bảo mật:
+296|Phù hợp?
+297|Sao chép danh mục kiểm tra
+298|Ngày
+299|Ngày:
+300|Số ngày từ lần cập nhật cuối
+301|Gửi email cho mọi đánh giá viên 2 tuần trước cuộc đánh giá.
+302|Gửi email cho mọi người theo dõi 1 tuần trước cuộc đánh giá.
+303|Xem tổng quan mọi cuộc đánh giá trong hệ thống, sắp xếp theo các tiêu chí.
+304|Cơ hội cải tiến
+305|Nội bộ
+306|Phù hợp
+307|Phân tích đánh giá
+308|Sự không phù hợp
+309|Số sự không phù hợp
+310|Số câu hỏi trong danh mục kiểm tra
+311|Số cơ hội cải tiến
+312|Đang mở
+313|Cuộc đánh giá đang mở
+314|Điểm cần cải thiện
+315|Chuẩn bị đánh giá: \"{{object.name}}\"
+316|Chuẩn bị đánh giá
+317|Quy trình
+318|Câu hỏi
+319|Số tham chiếu:
+320|Cuộc đánh giá liên quan
+321|Lỗi gửi SMS
+322|Gửi danh mục kiểm tra
+323|Gửi danh mục kiểm tra: \"{{object.name}}\"
+324|Trạng thái
+325|Điểm mạnh
+326|Điểm cần cải thiện
+327|Chưa xác định
+328|Dòng kiểm tra
+329|Các dòng kiểm tra
+330|Danh mục kiểm tra
+331|Báo cáo danh mục kiểm tra
+332|Tin nhắn website
+333|Lịch sử trao đổi trên website
+334|_Hủy
+335|_Sao chép
+336|Sổ tay
+337|Sổ tay của các hệ thống quản lý.
+338|Số sự không phù hợp
+339|Trạng thái Kanban cho biết tình huống đặc biệt:\n * Bình thường là mặc định\n * Bị chặn nghĩa là có trở ngại khiến việc không tiến triển\n * Sẵn sàng sang giai đoạn sau nghĩa là việc đã sẵn sàng chuyển tiếp
+340|Kế hoạch hành động
+341|Nhận xét kế hoạch hành động
+342|Cần có nhận xét kế hoạch hành động để chuyển sự không phù hợp sang Đang thực hiện.
+343|Đang dùng?
+344|Thêm mô tả ...
+345|Mọi hành động phải hoàn thành trước khi đóng sự không phù hợp.
+346|Phân tích
+347|Xác nhận phân tích
+348|Trao đổi thông tin kém
+349|Quan hệ với khách hàng/nhà cung cấp kém
+350|Nhu cầu xác định chưa rõ
+351|Bị chặn
+352|Nguyên nhân
+353|Nguyên nhân sự không phù hợp của hệ thống quản lý
+354|Nguyên nhân
+355|Nguyên nhân và phân tích
+356|Nguyên nhân sự không phù hợp
+357|Nguyên nhân con
+358|Mục con
+359|Sự không phù hợp đã đóng
+360|Nhận xét về kế hoạch hành động.
+361|Kết luận của lần xem xét hiệu lực gần nhất.
+362|Số ngày từ lần cập nhật
+363|Xác định thứ tự hiển thị
+364|Xem xét của lãnh đạo
+365|Sự không phù hợp dự thảo/mới
+366|Xem xét hiệu lực
+367|Luồng email
+368|Nhận xét đánh giá hiệu lực
+369|Cần có nhận xét đánh giá hiệu lực để đóng sự không phù hợp.
+370|Đánh giá bên ngoài
+371|Khiếu nại của khách hàng bên ngoài
+372|Người điền
+373|Nhóm
+374|Xem tổng quan mọi sự không phù hợp trong hệ thống, sắp xếp theo các tiêu chí.
+375|Nhân lực không có hoặc không đủ năng lực
+376|Thiếu thông tin
+377|Không tuân thủ hướng dẫn
+378|Đánh giá nội bộ
+379|Khiếu nại của khách hàng nội bộ
+380|Là giai đoạn bắt đầu
+381|Trạng thái Kanban
+382|Nặng
+383|Nhẹ
+384|Sự không phù hợp
+385|Sự không phù hợp
+386|Sự không phù hợp
+387|Sự không phù hợp chờ xem xét
+388|Xử lý tức thời sự không phù hợp
+389|Giai đoạn sự không phù hợp
+390|Các giai đoạn sự không phù hợp
+391|Sự không phù hợp đang mở
+392|Nguồn gốc
+393|Nguồn gốc sự không phù hợp của hệ thống quản lý
+394|Nguồn gốc
+395|Nguồn gốc sự không phù hợp
+396|Đường dẫn cha
+397|Đối tác
+398|Chờ phê duyệt
+399|Xem xét kế hoạch
+400|Chưa có quy trình
+401|Không tuân thủ quy trình
+402|Thực hiện quá trình
+403|Hội đồng chất lượng
+404|Sẵn sàng sang giai đoạn sau
+405|Mã tham chiếu
+406|Sự không phù hợp liên quan
+407|Liên quan đến
+408|Bản ghi
+409|Mô hình bản ghi
+410|Mức độ nghiêm trọng
+411|Mức độ nghiêm trọng của khiếu nại và sự không phù hợp
+412|Lỗi kỹ thuật
+413|Giai đoạn này được thu gọn trong Kanban khi \nkhông có bản ghi nào để hiển thị.
+414|Không có cơ sở
+415|Dùng để sắp xếp trạng thái. Số nhỏ đứng trước.
+416|Điều kiện làm việc
+417|phân tích
+418|hủy
+419|hoàn thành
+420|đang mở
+421|chờ xử lý
+422|Chọn ô này nếu đây là giai đoạn mặc định \ncho sự không phù hợp mới
+423|<strong>Thay đổi ảnh hưởng đến hệ thống quản lý:</strong>
+424|<strong>Kết luận:</strong>
+425|<strong>Chính sách:</strong>
+426|<strong>Biên bản xem xét</strong>
+427|Hành động:
+428|Thay đổi ảnh hưởng đến hệ thống quản lý
+429|Lần xem xét đã đóng
+430|Kết luận
+431|Quyết định
+432|Quyết định:
+433|Đầu vào
+434|Các dòng
+435|Lần xem xét đang mở
+436|Người tham dự
+437|Người tham dự:
+438|Chính sách
+439|Số tham chiếu :
+440|Xem xét
+441|Dòng xem xét
+442|Các dòng xem xét
+443|Biên bản xem xét
+444|Trạng thái:
+445|Khả năng xảy ra
+446|Khả năng xảy ra
+447|Khả năng xảy ra rủi ro
+448|Mức độ tác động rủi ro
+449|Rủi ro
+450|Mức độ tác động
+451|Giá trị

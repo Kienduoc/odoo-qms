@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!-- Mọi vai trò ISO đều đọc được sổ tay, quy trình, hướng dẫn -->
+    <record id="mgmtsystem.group_mgmtsystem_viewer" model="res.groups">
+        <field name="implied_ids" eval="[Command.link(ref('document_knowledge.group_document_user'))]" />
+    </record>
+    <!-- Chỉ Quản lý hệ thống (ban ISO) được soạn và ban hành tài liệu (kiểm soát tài liệu 7.5) -->
+    <record id="mgmtsystem.group_mgmtsystem_manager" model="res.groups">
+        <field name="implied_ids" eval="[Command.link(ref('document_page.group_document_manager'))]" />
+    </record>
+</odoo>

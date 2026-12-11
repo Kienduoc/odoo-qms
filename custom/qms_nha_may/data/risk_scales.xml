@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="prob_1" model="mgmtsystem.risk.probability"><field name="name">1 - Hiếm khi</field><field name="value">1</field><field name="description">Gần như không xảy ra, dưới 1 lần trong 5 năm</field></record>
+    <record id="prob_2" model="mgmtsystem.risk.probability"><field name="name">2 - Ít khi</field><field name="value">2</field><field name="description">Có thể xảy ra 1 lần trong 2–5 năm</field></record>
+    <record id="prob_3" model="mgmtsystem.risk.probability"><field name="name">3 - Đôi khi</field><field name="value">3</field><field name="description">Khoảng 1 lần mỗi năm</field></record>
+    <record id="prob_4" model="mgmtsystem.risk.probability"><field name="name">4 - Thường xuyên</field><field name="value">4</field><field name="description">Vài lần mỗi năm</field></record>
+    <record id="prob_5" model="mgmtsystem.risk.probability"><field name="name">5 - Gần như chắc chắn</field><field name="value">5</field><field name="description">Hằng tháng hoặc thường xuyên hơn</field></record>
+    <record id="sev_1" model="mgmtsystem.risk.severity"><field name="name">1 - Không đáng kể</field><field name="value">1</field><field name="description">Không ảnh hưởng khách hàng, xử lý ngay trong ca</field></record>
+    <record id="sev_2" model="mgmtsystem.risk.severity"><field name="name">2 - Nhỏ</field><field name="value">2</field><field name="description">Lỗi nội bộ, phát hiện trước khi giao, chi phí thấp</field></record>
+    <record id="sev_3" model="mgmtsystem.risk.severity"><field name="name">3 - Trung bình</field><field name="value">3</field><field name="description">Chậm giao hàng hoặc khiếu nại nhẹ từ khách hàng</field></record>
+    <record id="sev_4" model="mgmtsystem.risk.severity"><field name="name">4 - Lớn</field><field name="value">4</field><field name="description">Hàng lỗi đến khách hàng, phải thu hồi hoặc bồi thường</field></record>
+    <record id="sev_5" model="mgmtsystem.risk.severity"><field name="name">5 - Nghiêm trọng</field><field name="value">5</field><field name="description">Mất an toàn, vi phạm luật định hoặc mất khách hàng lớn</field></record>
+</odoo>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_audit_form_qms" model="ir.ui.view">
+        <field name="name">mgmtsystem.audit.form.qms</field>
+        <field name="model">mgmtsystem.audit</field>
+        <field name="inherit_id" ref="mgmtsystem_audit.view_mgmtsystem_audit_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_load_questions" type="object" string="Nạp câu hỏi từ ngân hàng"
+                        class="btn-primary" invisible="state == 'done'" />
+            </xpath>
+            <xpath expr="//field[@name='line_ids']" position="before">
+                <group>
+                    <field name="qms_process_ids" widget="many2many_tags" readonly="state == 'done'"
+                           placeholder="Để trống = nạp tất cả quá trình" />
+                </group>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_verification_line_list_qms" model="ir.ui.view">
+        <field name="name">mgmtsystem.verification.line.list.qms</field>
+        <field name="model">mgmtsystem.verification.line</field>
+        <field name="inherit_id" ref="mgmtsystem_audit.view_mgmtsystem_verification_line_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="before">
+                <field name="process_id" optional="show" />
+                <field name="clause" />
+            </xpath>
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="evidence" optional="hide" />
+            </xpath>
+            <xpath expr="//field[@name='procedure_id']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='is_conformed']" position="attributes">
+                <attribute name="string">Đạt</attribute>
+                <attribute name="width">60px</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

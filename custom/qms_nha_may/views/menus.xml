@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem id="menu_qms_risk" name="Rủi ro và cơ hội" parent="mgmtsystem.menu_mgmtsystem_main"
+              action="qms_risk_action" sequence="60" />
+    <menuitem id="menu_qms_objective_root" name="Mục tiêu chất lượng" parent="mgmtsystem.menu_mgmtsystem_main" sequence="70" />
+    <menuitem id="menu_qms_objective" name="Danh sách mục tiêu" parent="menu_qms_objective_root"
+              action="qms_objective_action" sequence="10" />
+    <menuitem id="menu_qms_objective_graph" name="Biểu đồ kết quả" parent="menu_qms_objective_root"
+              action="qms_objective_measure_action" sequence="20" />
+    <menuitem id="menu_qms_question" name="Ngân hàng câu hỏi đánh giá" parent="mgmtsystem.menu_mgmtsystem_configuration"
+              action="qms_audit_question_action" sequence="5" />
+    <menuitem id="menu_qms_process" name="Quá trình" parent="mgmtsystem.menu_mgmtsystem_configuration"
+              action="qms_process_action" sequence="6" />
+</odoo>

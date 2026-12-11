@@ -1,0 +1,111 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mgmtsystem_risk
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 23:57+0000\n"
+"PO-Revision-Date: 2026-12-10 23:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__company_id
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__create_uid
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__create_uid
+msgid "Created by"
+msgstr "Người tạo"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__create_date
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__create_date
+msgid "Created on"
+msgstr "Ngày tạo"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__description
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__description
+msgid "Description"
+msgstr "Mô tả"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__display_name
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__id
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__write_uid
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__write_date
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối lúc"
+
+#. module: mgmtsystem_risk
+#: model:ir.actions.act_window,name:mgmtsystem_risk.open_mgmtsystem_risk_probability_list
+#: model:ir.ui.menu,name:mgmtsystem_risk.menu_open_risk_probability
+#: model_terms:ir.ui.view,arch_db:mgmtsystem_risk.view_mgmtsystem_risk_probability_filter
+msgid "Probabilities"
+msgstr "Khả năng xảy ra"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__name
+#: model_terms:ir.ui.view,arch_db:mgmtsystem_risk.view_mgmtsystem_risk_probability_form
+msgid "Probability"
+msgstr "Khả năng xảy ra"
+
+#. module: mgmtsystem_risk
+#: model:ir.model,name:mgmtsystem_risk.model_mgmtsystem_risk_probability
+msgid "Risk Probability"
+msgstr "Khả năng xảy ra rủi ro"
+
+#. module: mgmtsystem_risk
+#: model:ir.model,name:mgmtsystem_risk.model_mgmtsystem_risk_severity
+msgid "Risk Severity"
+msgstr "Mức độ tác động rủi ro"
+
+#. module: mgmtsystem_risk
+#: model:ir.ui.menu,name:mgmtsystem_risk.menu_mgmtsystem_configuration_risk
+msgid "Risks"
+msgstr "Rủi ro"
+
+#. module: mgmtsystem_risk
+#: model:ir.actions.act_window,name:mgmtsystem_risk.open_mgmtsystem_risk_severity_list
+#: model:ir.ui.menu,name:mgmtsystem_risk.menu_open_risk_severity
+#: model_terms:ir.ui.view,arch_db:mgmtsystem_risk.view_mgmtsystem_risk_severity_filter
+msgid "Severities"
+msgstr "Mức độ tác động"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__name
+#: model_terms:ir.ui.view,arch_db:mgmtsystem_risk.view_mgmtsystem_risk_severity_form
+msgid "Severity"
+msgstr "Mức độ nghiêm trọng"
+
+#. module: mgmtsystem_risk
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_probability__value
+#: model:ir.model.fields,field_description:mgmtsystem_risk.field_mgmtsystem_risk_severity__value
+msgid "Value"
+msgstr "Giá trị"

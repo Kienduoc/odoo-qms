@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_qms_process_viewer,qms.process viewer,model_qms_process,mgmtsystem.group_mgmtsystem_viewer,1,0,0,0
+access_qms_process_user,qms.process user,model_qms_process,mgmtsystem.group_mgmtsystem_user,1,0,0,0
+access_qms_process_manager,qms.process manager,model_qms_process,mgmtsystem.group_mgmtsystem_manager,1,1,1,1
+access_qms_audit_question_viewer,qms.audit.question viewer,model_qms_audit_question,mgmtsystem.group_mgmtsystem_viewer,1,0,0,0
+access_qms_audit_question_user,qms.audit.question user,model_qms_audit_question,mgmtsystem.group_mgmtsystem_user,1,0,0,0
+access_qms_audit_question_manager,qms.audit.question manager,model_qms_audit_question,mgmtsystem.group_mgmtsystem_manager,1,1,1,1
+access_qms_risk_viewer,qms.risk viewer,model_qms_risk,mgmtsystem.group_mgmtsystem_viewer,1,0,0,0
+access_qms_risk_user,qms.risk user,model_qms_risk,mgmtsystem.group_mgmtsystem_user,1,1,1,0
+access_qms_risk_manager,qms.risk manager,model_qms_risk,mgmtsystem.group_mgmtsystem_manager,1,1,1,1
+access_qms_objective_viewer,qms.objective viewer,model_qms_objective,mgmtsystem.group_mgmtsystem_viewer,1,0,0,0
+access_qms_objective_user,qms.objective user,model_qms_objective,mgmtsystem.group_mgmtsystem_user,1,1,1,0
+access_qms_objective_manager,qms.objective manager,model_qms_objective,mgmtsystem.group_mgmtsystem_manager,1,1,1,1
+access_qms_objective_measure_viewer,qms.objective.measure viewer,model_qms_objective_measure,mgmtsystem.group_mgmtsystem_viewer,1,0,0,0
+access_qms_objective_measure_user,qms.objective.measure user,model_qms_objective_measure,mgmtsystem.group_mgmtsystem_user,1,1,1,0
+access_qms_objective_measure_manager,qms.objective.measure manager,model_qms_objective_measure,mgmtsystem.group_mgmtsystem_manager,1,1,1,1

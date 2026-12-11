@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="process_lanh_dao" model="qms.process">
+        <field name="name">Lãnh đạo và hoạch định</field>
+        <field name="code">lanh_dao</field>
+        <field name="sequence">10</field>
+        <field name="clause_hint">4, 5, 6</field>
+    </record>
+    <record id="process_ban_hang" model="qms.process">
+        <field name="name">Bán hàng và khách hàng</field>
+        <field name="code">ban_hang</field>
+        <field name="sequence">20</field>
+        <field name="clause_hint">8.2, 9.1.2</field>
+    </record>
+    <record id="process_mua_hang" model="qms.process">
+        <field name="name">Mua hàng và nhà cung cấp</field>
+        <field name="code">mua_hang</field>
+        <field name="sequence">30</field>
+        <field name="clause_hint">8.4</field>
+    </record>
+    <record id="process_san_xuat" model="qms.process">
+        <field name="name">Sản xuất</field>
+        <field name="code">san_xuat</field>
+        <field name="sequence">40</field>
+        <field name="clause_hint">8.1, 8.5</field>
+    </record>
+    <record id="process_kiem_tra" model="qms.process">
+        <field name="name">Kiểm tra chất lượng và kiểm soát đầu ra không phù hợp</field>
+        <field name="code">kiem_tra</field>
+        <field name="sequence">50</field>
+        <field name="clause_hint">8.6, 8.7</field>
+    </record>
+    <record id="process_kho" model="qms.process">
+        <field name="name">Kho và giao hàng</field>
+        <field name="code">kho</field>
+        <field name="sequence">60</field>
+        <field name="clause_hint">8.5.3, 8.5.4, 8.5.5</field>
+    </record>
+    <record id="process_thiet_bi" model="qms.process">
+        <field name="name">Thiết bị đo, hạ tầng và bảo trì</field>
+        <field name="code">thiet_bi</field>
+        <field name="sequence">70</field>
+        <field name="clause_hint">7.1.3, 7.1.4, 7.1.5</field>
+    </record>
+    <record id="process_nhan_su" model="qms.process">
+        <field name="name">Nhân sự và đào tạo</field>
+        <field name="code">nhan_su</field>
+        <field name="sequence">80</field>
+        <field name="clause_hint">7.1.2, 7.2, 7.3</field>
+    </record>
+    <record id="process_tai_lieu" model="qms.process">
+        <field name="name">Tài liệu và hồ sơ</field>
+        <field name="code">tai_lieu</field>
+        <field name="sequence">90</field>
+        <field name="clause_hint">7.5</field>
+    </record>
+    <record id="process_cai_tien" model="qms.process">
+        <field name="name">Đo lường, đánh giá và cải tiến</field>
+        <field name="code">cai_tien</field>
+        <field name="sequence">100</field>
+        <field name="clause_hint">9.1, 9.2, 9.3, 10</field>
+    </record>
+</odoo>

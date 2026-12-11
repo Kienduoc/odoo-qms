@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="qms_risk_list" model="ir.ui.view">
+        <field name="name">qms.risk.list</field>
+        <field name="model">qms.risk</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="level == 'high'" decoration-warning="level == 'medium'" decoration-muted="state == 'closed'">
+                <field name="kind" />
+                <field name="name" />
+                <field name="process_id" />
+                <field name="probability_id" optional="hide" />
+                <field name="severity_id" optional="hide" />
+                <field name="score" />
+                <field name="level" widget="badge" width="120px" decoration-danger="level == 'high'" decoration-warning="level == 'medium'" decoration-success="level == 'low'" />
+                <field name="user_id" widget="many2one_avatar_user" />
+                <field name="review_date" />
+                <field name="state" widget="badge" />
+            </list>
+        </field>
+    </record>
+    <record id="qms_risk_form" model="ir.ui.view">
+        <field name="name">qms.risk.form</field>
+        <field name="model">qms.risk</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="state" widget="statusbar" options="{'clickable': '1'}" />
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1><field name="name" placeholder="VD: Nhà cung cấp thép duy nhất ngừng giao hàng" /></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="kind" widget="radio" options="{'horizontal': true}" />
+                            <field name="process_id" />
+                            <field name="user_id" />
+                            <field name="review_date" />
+                            <field name="system_id" />
+                        </group>
+                        <group>
+                            <field name="probability_id" />
+                            <field name="severity_id" />
+                            <field name="score" />
+                            <field name="level" widget="badge" decoration-danger="level == 'high'" decoration-warning="level == 'medium'" decoration-success="level == 'low'" />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Bối cảnh và xử lý" name="treatment">
+                            <group>
+                                <field name="context_issue" />
+                                <field name="treatment" />
+                            </group>
+                        </page>
+                        <page string="Hành động liên quan" name="actions">
+                            <field name="action_ids" />
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+    <record id="qms_risk_kanban" model="ir.ui.view">
+        <field name="name">qms.risk.kanban</field>
+        <field name="model">qms.risk</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="state" highlight_color="color">
+                <field name="level" />
+                <templates>
+                    <t t-name="card">
+                        <field name="name" class="fw-bold" />
+                        <div><field name="process_id" /></div>
+                        <footer>
+                            <field name="level" widget="badge" decoration-danger="level == 'high'" decoration-warning="level == 'medium'" decoration-success="level == 'low'" />
+                            <span>Điểm: <field name="score" /></span>
+                            <field name="user_id" widget="many2one_avatar_user" class="ms-auto" />
+                        </footer>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+    <record id="qms_risk_pivot" model="ir.ui.view">
+        <field name="name">qms.risk.pivot</field>
+        <field name="model">qms.risk</field>
+        <field name="arch" type="xml">
+            <pivot string="Ma trận rủi ro">
+                <field name="probability_id" type="row" />
+                <field name="severity_id" type="col" />
+            </pivot>
+        </field>
+    </record>
+    <record id="qms_risk_search" model="ir.ui.view">
+        <field name="name">qms.risk.search</field>
+        <field name="model">qms.risk</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="process_id" />
+                <field name="user_id" />
+                <filter name="risk" string="Rủi ro" domain="[('kind', '=', 'risk')]" />
+                <filter name="opportunity" string="Cơ hội" domain="[('kind', '=', 'opportunity')]" />
+                <separator />
+                <filter name="high" string="Mức cao" domain="[('level', '=', 'high')]" />
+                <filter name="active_items" string="Chưa đóng" domain="[('state', '!=', 'closed')]" />
+                <filter name="overdue" string="Quá hạn xem lại" domain="[('review_date', '&lt;', context_today().strftime('%Y-%m-%d')), ('state', '!=', 'closed')]" />
+                <group>
+                    <filter name="by_process" string="Quá trình" context="{'group_by': 'process_id'}" />
+                    <filter name="by_level" string="Mức độ" context="{'group_by': 'level'}" />
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="qms_risk_action" model="ir.actions.act_window">
+        <field name="name">Rủi ro và cơ hội</field>
+        <field name="res_model">qms.risk</field>
+        <field name="view_mode">list,kanban,form,pivot</field>
+        <field name="context">{'search_default_active_items': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Ghi nhận rủi ro hoặc cơ hội đầu tiên</p>
+            <p>Đánh giá theo khả năng xảy ra × mức độ tác động (thang 1–5). Điểm ≥ 15 là mức cao, 8–14 trung bình.</p>
+        </field>
+    </record>
+</odoo>

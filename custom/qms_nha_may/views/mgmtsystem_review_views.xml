@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_review_form_qms" model="ir.ui.view">
+        <field name="name">mgmtsystem.review.form.qms</field>
+        <field name="model">mgmtsystem.review</field>
+        <field name="inherit_id" ref="mgmtsystem_review.view_mgmtsystem_review_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='inputs']" position="after">
+                <page name="qms_inputs" string="Đầu vào ISO 9001 (9.3.2)">
+                    <group>
+                        <field name="qms_audit_ids" widget="many2many_tags" />
+                    </group>
+                    <separator string="Mục tiêu chất lượng" />
+                    <field name="qms_objective_ids">
+                        <list>
+                            <field name="name" />
+                            <field name="target" />
+                            <field name="last_value" />
+                            <field name="status" widget="badge" decoration-danger="status == 'not_met'" decoration-success="status == 'met'" />
+                        </list>
+                    </field>
+                    <separator string="Rủi ro và cơ hội" />
+                    <field name="qms_risk_ids">
+                        <list>
+                            <field name="kind" />
+                            <field name="name" />
+                            <field name="score" />
+                            <field name="level" />
+                            <field name="state" />
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

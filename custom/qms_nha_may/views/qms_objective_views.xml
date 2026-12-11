@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="qms_objective_list" model="ir.ui.view">
+        <field name="name">qms.objective.list</field>
+        <field name="model">qms.objective</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="status == 'not_met'" decoration-success="status == 'met'">
+                <field name="sequence" widget="handle" />
+                <field name="year" options="{'enable_formatting': false}" />
+                <field name="name" />
+                <field name="process_id" optional="show" />
+                <field name="direction" />
+                <field name="target" />
+                <field name="unit" />
+                <field name="last_value" />
+                <field name="last_period" />
+                <field name="status" widget="badge" decoration-danger="status == 'not_met'" decoration-success="status == 'met'" />
+                <field name="user_id" widget="many2one_avatar_user" optional="show" />
+            </list>
+        </field>
+    </record>
+    <record id="qms_objective_form" model="ir.ui.view">
+        <field name="name">qms.objective.form</field>
+        <field name="model">qms.objective</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1><field name="name" placeholder="VD: Giảm tỷ lệ hàng lỗi tại khách hàng" /></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="metric" />
+                            <field name="direction" />
+                            <field name="target" />
+                            <field name="unit" />
+                            <field name="frequency" />
+                        </group>
+                        <group>
+                            <field name="year" options="{'enable_formatting': false}" />
+                            <field name="process_id" />
+                            <field name="user_id" />
+                            <field name="last_value" />
+                            <field name="status" widget="badge" decoration-danger="status == 'not_met'" decoration-success="status == 'met'" />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Kết quả đo" name="measures">
+                            <field name="measure_ids">
+                                <list editable="bottom" decoration-danger="not met" decoration-success="met">
+                                    <field name="period" />
+                                    <field name="value" />
+                                    <field name="met" />
+                                    <field name="note" />
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Kế hoạch" name="plan">
+                            <field name="plan" />
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+    <record id="qms_objective_measure_graph" model="ir.ui.view">
+        <field name="name">qms.objective.measure.graph</field>
+        <field name="model">qms.objective.measure</field>
+        <field name="arch" type="xml">
+            <graph string="Kết quả mục tiêu" type="line">
+                <field name="period" interval="month" type="row" />
+                <field name="objective_id" type="col" />
+                <field name="value" type="measure" />
+            </graph>
+        </field>
+    </record>
+    <record id="qms_objective_measure_list" model="ir.ui.view">
+        <field name="name">qms.objective.measure.list</field>
+        <field name="model">qms.objective.measure</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="objective_id" />
+                <field name="period" />
+                <field name="value" />
+                <field name="met" />
+                <field name="note" />
+            </list>
+        </field>
+    </record>
+    <record id="qms_objective_action" model="ir.actions.act_window">
+        <field name="name">Mục tiêu chất lượng</field>
+        <field name="res_model">qms.objective</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="qms_objective_measure_action" model="ir.actions.act_window">
+        <field name="name">Biểu đồ mục tiêu</field>
+        <field name="res_model">qms.objective.measure</field>
+        <field name="view_mode">graph,list</field>
+    </record>
+</odoo>

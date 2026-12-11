@@ -1,0 +1,27 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* document_page_procedure
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 23:57+0000\n"
+"PO-Revision-Date: 2026-12-10 23:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: document_page_procedure
+#: model:ir.actions.act_window,name:document_page_procedure.action_procedures
+#: model:ir.ui.menu,name:document_page_procedure.menu_mgmtsystem_manuals_procedures
+msgid "Procedures"
+msgstr "Quy trình"
+
+#. module: document_page_procedure
+#: model_terms:ir.actions.act_window,help:document_page_procedure.action_procedures
+msgid "Procedures of your management system."
+msgstr "Các quy trình của hệ thống quản lý."

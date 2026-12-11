@@ -1,0 +1,230 @@
+0|Tệp đính kèm
+1|Truy cập tập trung vào Tài liệu
+2|Cấu hình thiết lập
+3|Cấu hình
+4|Tên hiển thị
+5|Người dùng Tri thức tài liệu
+6|Tài liệu
+7|Tri thức tài liệu
+8|ID
+9|Tri thức
+10|Quản lý tài liệu và tri thức
+11|Quản lý tài liệu và các ứng dụng liên quan đến tri thức\n            \n        
+12|Mô hình
+13|Mô hình tài nguyên
+14|Thiết lập
+15|Khi bật trường này, mọi người dùng có thể quản lý tệp đính kèm tập trung từ menu Tri thức tài liệu/Tài liệu.
+16|%s (bản sao)
+17|Cần xử lý
+18|Đang hoạt động
+19|Hoạt động
+20|Biểu tượng hoạt động ngoại lệ
+21|Trạng thái hoạt động
+22|Biểu tượng loại hoạt động
+23|Đã lưu trữ
+24|Số tệp đính kèm
+25|Tác giả
+26|URL nội bộ
+27|Duyệt nội dung Wiki
+28|Hủy
+29|Danh mục
+30|Danh mục
+31|Thay đổi
+32|Mục con
+33|Bấm để tạo trang mới.
+34|Đóng
+35|Mã màu
+36|Công ty
+37|Nội dung
+38|Tạo menu
+39|Người tạo
+40|Ngày tạo
+41|Mô tả thay đổi
+42|So sánh
+43|Khác biệt
+44|Danh mục tài liệu
+45|Trang tài liệu
+46|Lịch sử trang tài liệu
+47|Xem khác biệt trang tài liệu
+48|Người soạn thảo
+49|Người theo dõi
+50|Người theo dõi (Đối tác)
+51|Biểu tượng Font Awesome, ví dụ fa-tasks
+52|Bản mới nhất
+53|Có tin nhắn
+54|Lịch sử
+55|Biểu tượng
+56|Biểu tượng báo hoạt động ngoại lệ.
+57|Nếu chọn, tin nhắn mới cần bạn chú ý.
+58|Nếu chọn, một số tin nhắn bị lỗi gửi.
+59|Nếu đặt, trang chỉ truy cập được từ công ty này
+60|Hình ảnh
+61|Thông tin
+62|Đang theo dõi
+63|Ngày đóng góp gần nhất
+64|Người đóng góp gần nhất
+65|Cập nhật lần cuối bởi
+66|Cập nhật lần cuối lúc
+67|Quản lý
+68|Menu
+69|Thông tin menu
+70|Tên menu
+71|Lỗi gửi tin nhắn
+72|Tin nhắn
+73|Hạn hoạt động của tôi
+74|Tên
+75|Tên của thay đổi
+76|Hạn hoạt động kế tiếp
+77|Tóm tắt hoạt động kế tiếp
+78|Loại hoạt động kế tiếp
+79|Số việc cần xử lý
+80|Số lỗi
+81|Số tin nhắn cần xử lý
+82|Số tin nhắn bị lỗi gửi
+83|Trang
+84|Lịch sử trang
+85|Lịch sử trang
+86|Loại trang
+87|Trang
+88|Lịch sử các trang
+89|Menu cha
+90|Người phụ trách
+91|Lần ban hành 01
+92|Lần sửa đổi
+93|Chọn một hoặc tối đa hai lần sửa đổi trong lịch sử!
+94|Trạng thái theo hoạt động\nQuá hạn: Đã qua ngày hạn\nHôm nay: Hạn là hôm nay\nĐã lên kế hoạch: Hoạt động sắp tới.
+95|Tóm tắt
+96|Mẫu
+97|Mẫu nội dung dùng cho mọi trang mới thuộc danh mục này.
+98|Tiêu đề
+99|Tài nguyên cấp cao nhất
+100|Loại
+101|Loại hoạt động ngoại lệ trên bản ghi.
+102|Dùng để liên kết tài nguyên một cách duy nhất
+103|Trình tạo menu
+104|Không thể tạo danh mục lồng vòng.
+105|Ví dụ: Ngày xửa ngày xưa...
+106|Ví dụ: Sửa ... cho ...
+107|hoặc
+108|tóm tắt
+109|Quy trình
+110|Các quy trình của hệ thống quản lý.
+111|Hướng dẫn công việc
+112|Các hướng dẫn công việc của hệ thống quản lý.
+113|Hành động
+114|Ứng dụng
+115|Người phê duyệt
+116|Đánh giá viên
+117|Đánh giá
+118|Ô tô
+119|Khiếu nại
+120|Phê duyệt tài liệu
+121|Phê duyệt trang tài liệu
+122|Hệ thống tài liệu
+123|Môi trường
+124|Sổ tay môi trường
+125|Mẫu sổ tay môi trường
+126|Khía cạnh môi trường
+127|Sự kiện đáng lo ngại
+128|Mối nguy
+129|Sổ tay an toàn sức khỏe
+130|Mẫu sổ tay an toàn sức khỏe
+131|Vệ sinh và an toàn
+132|Ngành
+133|An toàn thông tin
+134|Sổ tay an toàn thông tin
+135|Mẫu sổ tay an toàn thông tin
+136|Chỉ số đo lường hiệu quả (KPI)
+137|Phòng thí nghiệm
+138|Quản lý KPI.
+139|Quản lý đánh giá và danh mục kiểm tra.
+140|Quản lý khiếu nại của khách hàng như sự không phù hợp.
+141|Quản lý hành động tức thời, khắc phục, phòng ngừa và cơ hội cải tiến.
+142|Quản lý hệ thống quản lý, sổ tay, KPI, sự không phù hợp, hành động, phản hồi, đánh giá, xem xét.
+143|Quản lý phân tích, hoạch định và xử lý sự không phù hợp.
+144|Quản lý quy trình phê duyệt để kiểm soát tài liệu.
+145|Quản lý hệ thống quản lý chất lượng ngành ô tô (IATF 16949).
+146|Quản lý hệ thống quản lý môi trường (ISO 14001).
+147|Quản lý hệ thống quản lý an toàn sức khỏe nghề nghiệp (ISO 45001, OHSAS 18001).
+148|Quản lý hệ thống quản lý an toàn thông tin (ISO 27001)
+149|Quản lý hệ thống quản lý chất lượng phòng thí nghiệm (ISO 17025).
+150|Quản lý hệ thống quản lý chất lượng (ISO 9001).
+151|Xem xét của lãnh đạo
+152|Hệ thống quản lý
+153|Hệ thống quản lý
+154|Sổ tay
+155|Quản trị phân hệ, được sửa dữ liệu cấu hình.
+156|Người dùng có thêm quyền phê duyệt.
+157|Người dùng có thêm quyền riêng cho đánh giá viên, như xem xét hiệu lực.
+158|Người dùng chỉ được xem.
+159|Người dùng được xem và sửa.
+160|Sự không phù hợp
+161|Cung cấp danh mục Khía cạnh môi trường.\n- Cài module mgmtsystem_environmental_aspect.
+162|Cung cấp Sự kiện đáng lo ngại.\n- Cài module mgmtsystem_security_event.
+163|Cung cấp Mối nguy.\n- Cài module mgmtsystem_hazard.
+164|Cung cấp danh mục Hướng dẫn công việc.\n- Cài module document_page_work_instruction.
+165|Cung cấp mẫu Sổ tay môi trường theo ISO 14001:2004.
+166|Cung cấp danh mục và mẫu tài liệu Sự kiện đáng lo ngại.
+167|Cung cấp mẫu Sổ tay an toàn sức khỏe theo ISO 45001 / OHSAS 18001.
+168|Cung cấp mẫu Sổ tay an toàn thông tin theo ISO 27001.
+169|Cung cấp danh mục và mẫu tài liệu Quy trình.
+170|Cung cấp mẫu Sổ tay chất lượng theo ISO 9001:2008.
+171|Cung cấp danh mục và mẫu tài liệu Hướng dẫn công việc.
+172|Cung cấp mẫu sổ tay an toàn sức khỏe.\n- Cài module document_page_health_safety_manual.
+173|Cung cấp mẫu sổ tay chất lượng.\n- Cài module document_page_quality_manual.
+174|Cung cấp công cụ hành động và cơ hội cải tiến.\n- Cài module mgmtsystem_action.
+175|Cung cấp danh mục và mẫu tài liệu Khía cạnh môi trường.
+176|Cung cấp danh mục và mẫu tài liệu Mối nguy.
+177|Cung cấp mẫu sổ tay môi trường.\n- Cài module document_page_environment_manual.
+178|Cung cấp sổ tay an toàn thông tin.\n- Cài module mgmtsystem_info_security_manual.
+179|Cung cấp công cụ đánh giá.\n- Cài module mgmtsystem_audit.
+180|Cung cấp công cụ quản lý chất lượng ngành ô tô.\n- Cài module mgmtsystem_iatf16949.
+181|Cung cấp công cụ khiếu nại.\n- Cài module mgmtsystem_claim.
+182|Cung cấp phê duyệt và lịch sử tài liệu. \n- Cài module document_page_approval.
+183|Cung cấp công cụ quản lý môi trường.\n- Cài module mgmtsystem_environment.
+184|Cung cấp công cụ quản lý an toàn sức khỏe.\n- Cài module mgmtsystem_health_safety.
+185|Cung cấp công cụ an toàn thông tin.\n- Cài module mgmtsystem_information_security.
+186|Cung cấp chỉ số đo lường hiệu quả.\n- Cài module mgmtsystem_kpi.
+187|Cung cấp công cụ quản lý chất lượng phòng thí nghiệm.\n- Cài module mgmtsystem_iso17025.
+188|Cung cấp công cụ sự không phù hợp.\n- Cài module mgmtsystem_nonconformity.
+189|Cung cấp danh mục quy trình.\n- Cài module document_page_procedure.
+190|Cung cấp công cụ quản lý chất lượng.\n- Cài module mgmtsystem_quality.
+191|Cung cấp công cụ xem xét.\n- Cài module mgmtsystem_review.
+192|Chất lượng
+193|Sổ tay chất lượng
+194|Mẫu sổ tay chất lượng
+195|Công cụ chất lượng
+196|Báo cáo
+197|Xem xét
+198|Hệ thống
+199|Hệ thống
+200|Các module sau chưa có: %(addons)s\nXem thêm ở issue tương ứng trên Github và cân nhắc đóng góp:\n
+201|Xem xét của lãnh đạo cao nhất.
+202|Người dùng
+203|Người xem
+204|Số hành động
+205|Số ngày để đóng
+206|Số ngày để mở
+207|Số ngày quá hạn
+208|<p>Xin chào <t t-out=\"object.user_id.name\"/>,</p>\n\n<p>\nĐây là thư tự động nhắc rằng hành động\nsau cần hoàn thành trong 10 ngày nữa (<t t-out=\"object.date_deadline\"/>):\n\n<b><a t-att-href=\"object.get_action_url()\"><t t-out=\"object.name\"/></a></b>\n</p>\n\n<p>\nCảm ơn và chúc một ngày tốt lành.<br/>\n--<br/>\nOdoo\n</p>\n            \n        
+209|<p>Xin chào <t t-out=\"object.user_id.name\"/>,</p>\n\n<p>Bạn vừa được giao một hành động mới: <b><a t-att-href=\"object.get_action_url()\"><t t-out=\"object.name\"/></a></b></p>\n<p><b>Hạn: </b><t t-out=\"object.date_deadline or ''\"/></p>\n\n<p>Vui lòng dùng các giai đoạn và tin nhắn của hành động để ghi nhận tiến độ.</p>\n\n<p>\nCảm ơn<br/>\n--<br/>\nOdoo\n</p>\n            \n        
+210|Hành động
+211|Đã giao hành động
+212|Giai đoạn hành động
+213|Nhãn hành động
+214|Tiêu đề hành động...
+215|Thêm mô tả...
+216|Số ngày tồn tại
+217|Đã hủy
+218|Bấm để thêm nhãn mới.
+219|Ngày đóng
+220|Đã đóng
+221|Ngày đóng
+222|Hành động khắc phục
+223|Ngày tạo
+224|Hạn
+225|Xóa
+226|Mô tả
+227|Dự thảo
+228|Sửa
+229|Gửi email nhắc hành động 10 ngày trước hạn.

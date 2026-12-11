@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <record id="question_lanh_dao_01" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">4.1</field>
+        <field name="sequence">10</field>
+        <field name="name">Doanh nghiệp đã xác định các vấn đề nội bộ và bên ngoài ảnh hưởng đến khả năng đạt kết quả mong muốn chưa? Có xem lại định kỳ không?</field>
+        <field name="evidence">Bảng phân tích bối cảnh (SWOT/PESTLE), ngày xem lại gần nhất, biên bản xem xét lãnh đạo</field>
+    </record>
+    <record id="question_lanh_dao_02" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">4.2</field>
+        <field name="sequence">20</field>
+        <field name="name">Các bên quan tâm liên quan và yêu cầu của họ (khách hàng, cơ quan quản lý, nhà cung cấp, người lao động) đã được nhận diện và theo dõi chưa?</field>
+        <field name="evidence">Danh sách bên quan tâm và yêu cầu, cách cập nhật</field>
+    </record>
+    <record id="question_lanh_dao_03" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">4.3</field>
+        <field name="sequence">30</field>
+        <field name="name">Phạm vi hệ thống quản lý chất lượng có được lập thành văn bản, nêu rõ sản phẩm, địa điểm và lý giải các yêu cầu không áp dụng không?</field>
+        <field name="evidence">Sổ tay hoặc văn bản phạm vi; lý do nếu loại trừ thiết kế (8.3)</field>
+    </record>
+    <record id="question_lanh_dao_04" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">4.4</field>
+        <field name="sequence">40</field>
+        <field name="name">Các quá trình chính, đầu vào – đầu ra, trình tự, tương tác, chỉ số theo dõi và người chịu trách nhiệm đã được xác định chưa?</field>
+        <field name="evidence">Sơ đồ quá trình, bảng chỉ số theo quá trình</field>
+    </record>
+    <record id="question_lanh_dao_05" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">5.1</field>
+        <field name="sequence">50</field>
+        <field name="name">Lãnh đạo cao nhất thể hiện cam kết thế nào: tham gia xem xét lãnh đạo, cung cấp nguồn lực, thúc đẩy cải tiến?</field>
+        <field name="evidence">Phỏng vấn lãnh đạo, biên bản họp, quyết định cấp nguồn lực</field>
+    </record>
+    <record id="question_lanh_dao_06" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">5.1.2</field>
+        <field name="sequence">60</field>
+        <field name="name">Yêu cầu của khách hàng và luật định có được xác định, đáp ứng; sự thỏa mãn khách hàng có được duy trì làm trọng tâm không?</field>
+        <field name="evidence">Chỉ số khiếu nại, giao hàng đúng hạn, khảo sát khách hàng</field>
+    </record>
+    <record id="question_lanh_dao_07" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">5.2</field>
+        <field name="sequence">70</field>
+        <field name="name">Chính sách chất lượng có được ban hành, phù hợp định hướng, được phổ biến và nhân viên hiểu không?</field>
+        <field name="evidence">Văn bản chính sách, nơi niêm yết, phỏng vấn 2–3 công nhân</field>
+    </record>
+    <record id="question_lanh_dao_08" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">5.3</field>
+        <field name="sequence">80</field>
+        <field name="name">Trách nhiệm và quyền hạn cho các vai trò liên quan đến chất lượng có được phân công và truyền đạt không?</field>
+        <field name="evidence">Sơ đồ tổ chức, mô tả công việc, quyết định phân công</field>
+    </record>
+    <record id="question_lanh_dao_09" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">6.1</field>
+        <field name="sequence">90</field>
+        <field name="name">Rủi ro và cơ hội có được xác định, đánh giá và có hành động xử lý được theo dõi hiệu lực không?</field>
+        <field name="evidence">Sổ rủi ro – cơ hội, hành động đi kèm, ngày xem lại</field>
+    </record>
+    <record id="question_lanh_dao_10" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">6.2</field>
+        <field name="sequence">100</field>
+        <field name="name">Mục tiêu chất lượng có đo được, có kế hoạch (làm gì, nguồn lực, ai, khi nào, đánh giá thế nào) và được theo dõi định kỳ không?</field>
+        <field name="evidence">Bảng mục tiêu, số liệu theo kỳ, kế hoạch thực hiện</field>
+    </record>
+    <record id="question_lanh_dao_11" model="qms.audit.question">
+        <field name="process_id" ref="process_lanh_dao" />
+        <field name="clause">6.3</field>
+        <field name="sequence">110</field>
+        <field name="name">Khi thay đổi hệ thống (dây chuyền, sơ đồ tổ chức, quy trình), doanh nghiệp có hoạch định thay đổi và xét đến hậu quả, nguồn lực không?</field>
+        <field name="evidence">Hồ sơ quản lý thay đổi gần nhất</field>
+    </record>
+    <record id="question_ban_hang_01" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">8.2.1</field>
+        <field name="sequence">10</field>
+        <field name="name">Có kênh trao đổi với khách hàng về thông tin sản phẩm, hợp đồng, phản hồi và khiếu nại, tài sản của khách hàng không?</field>
+        <field name="evidence">Quy trình bán hàng, nhật ký trao đổi, mẫu phản hồi</field>
+    </record>
+    <record id="question_ban_hang_02" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">8.2.2</field>
+        <field name="sequence">20</field>
+        <field name="name">Yêu cầu sản phẩm (gồm yêu cầu luật định và yêu cầu doanh nghiệp tự đặt ra) có được xác định trước khi chào hàng không?</field>
+        <field name="evidence">Hồ sơ chào giá, bảng thông số kỹ thuật</field>
+    </record>
+    <record id="question_ban_hang_03" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">8.2.3</field>
+        <field name="sequence">30</field>
+        <field name="name">Đơn hàng/hợp đồng có được xem xét khả năng đáp ứng trước khi cam kết; khác biệt có được giải quyết và lưu hồ sơ không?</field>
+        <field name="evidence">3 đơn hàng mẫu, chữ ký xem xét, ghi chú khác biệt</field>
+    </record>
+    <record id="question_ban_hang_04" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">8.2.4</field>
+        <field name="sequence">40</field>
+        <field name="name">Khi yêu cầu thay đổi, tài liệu liên quan có được sửa và người liên quan có được thông báo không?</field>
+        <field name="evidence">Đơn hàng có thay đổi, thông báo cho sản xuất</field>
+    </record>
+    <record id="question_ban_hang_05" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">9.1.2</field>
+        <field name="sequence">50</field>
+        <field name="name">Doanh nghiệp theo dõi cảm nhận của khách hàng bằng cách nào và có phân tích kết quả không?</field>
+        <field name="evidence">Khảo sát, đánh giá nhà cung cấp do khách hàng gửi, phân tích xu hướng</field>
+    </record>
+    <record id="question_ban_hang_06" model="qms.audit.question">
+        <field name="process_id" ref="process_ban_hang" />
+        <field name="clause">10.2</field>
+        <field name="sequence">60</field>
+        <field name="name">Khiếu nại của khách hàng có được ghi nhận, phân tích nguyên nhân, xử lý và phản hồi đúng hạn không?</field>
+        <field name="evidence">Sổ khiếu nại, phiếu 8D hoặc phiếu KPH, thời gian phản hồi</field>
+    </record>
+    <record id="question_mua_hang_01" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.1</field>
+        <field name="sequence">10</field>
+        <field name="name">Doanh nghiệp có tiêu chí đánh giá, lựa chọn, theo dõi và đánh giá lại nhà cung cấp không? Có lưu kết quả không?</field>
+        <field name="evidence">Danh sách nhà cung cấp được duyệt, phiếu đánh giá, kết quả đánh giá lại năm nay</field>
+    </record>
+    <record id="question_mua_hang_02" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.2</field>
+        <field name="sequence">20</field>
+        <field name="name">Mức độ kiểm soát (kiểm tra đầu vào, chứng chỉ, đánh giá tại chỗ) có tương xứng với mức ảnh hưởng của hàng mua đến chất lượng không?</field>
+        <field name="evidence">Phân loại vật tư theo mức quan trọng, kế hoạch kiểm tra đầu vào</field>
+    </record>
+    <record id="question_mua_hang_03" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.3</field>
+        <field name="sequence">30</field>
+        <field name="name">Đơn đặt hàng có nêu đủ yêu cầu (quy cách, tiêu chuẩn, chứng chỉ, năng lực nhân sự nếu cần) trước khi gửi nhà cung cấp không?</field>
+        <field name="evidence">3 đơn đặt hàng mẫu, người duyệt đơn</field>
+    </record>
+    <record id="question_mua_hang_04" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.2</field>
+        <field name="sequence">40</field>
+        <field name="name">Quá trình gia công ngoài (thuê mạ, sơn, nhiệt luyện…) có được kiểm soát như một phần hệ thống không?</field>
+        <field name="evidence">Danh sách quá trình thuê ngoài, hợp đồng, kết quả kiểm tra</field>
+    </record>
+    <record id="question_mua_hang_05" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.1</field>
+        <field name="sequence">50</field>
+        <field name="name">Khi nhà cung cấp giao hàng lỗi, có yêu cầu hành động khắc phục và theo dõi kết quả không?</field>
+        <field name="evidence">Phiếu yêu cầu khắc phục gửi nhà cung cấp, phản hồi</field>
+    </record>
+    <record id="question_mua_hang_06" model="qms.audit.question">
+        <field name="process_id" ref="process_mua_hang" />
+        <field name="clause">8.4.2</field>
+        <field name="sequence">60</field>
+        <field name="name">Vật tư nhận về có được kiểm tra hoặc xác nhận trước khi đưa vào sản xuất không?</field>
+        <field name="evidence">Phiếu kiểm tra đầu vào, nhãn trạng thái tại kho</field>
+    </record>
+    <record id="question_san_xuat_01" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.1</field>
+        <field name="sequence">10</field>
+        <field name="name">Kế hoạch sản xuất có xác định yêu cầu sản phẩm, tiêu chí chấp nhận, nguồn lực và hồ sơ cần lưu không?</field>
+        <field name="evidence">Lệnh sản xuất, kế hoạch tuần, kế hoạch kiểm soát</field>
+    </record>
+    <record id="question_san_xuat_02" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.1</field>
+        <field name="sequence">20</field>
+        <field name="name">Tại vị trí làm việc có sẵn hướng dẫn công việc, thông số kỹ thuật đúng phiên bản hiện hành không?</field>
+        <field name="evidence">Đối chiếu hướng dẫn tại máy với danh mục tài liệu</field>
+    </record>
+    <record id="question_san_xuat_03" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.1</field>
+        <field name="sequence">30</field>
+        <field name="name">Thông số quá trình quan trọng (nhiệt độ, áp suất, lực siết…) có được theo dõi và ghi lại đúng tần suất không?</field>
+        <field name="evidence">Phiếu theo dõi thông số 1 ca gần nhất</field>
+    </record>
+    <record id="question_san_xuat_04" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.1</field>
+        <field name="sequence">40</field>
+        <field name="name">Các quá trình mà kết quả không kiểm tra được sau đó (hàn, sơn, ép…) có được phê duyệt năng lực quá trình không?</field>
+        <field name="evidence">Hồ sơ xác nhận quá trình đặc biệt, chứng chỉ thợ</field>
+    </record>
+    <record id="question_san_xuat_05" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.1</field>
+        <field name="sequence">50</field>
+        <field name="name">Có biện pháp chống sai lỗi do con người (poka-yoke, kiểm tra chéo, đồ gá) ở công đoạn hay lỗi không?</field>
+        <field name="evidence">Quan sát tại dây chuyền, danh sách biện pháp</field>
+    </record>
+    <record id="question_san_xuat_06" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.2</field>
+        <field name="sequence">60</field>
+        <field name="name">Sản phẩm có được nhận biết và truy vết được (mã lô, ngày sản xuất, ca, máy) từ thành phẩm ngược về nguyên liệu không?</field>
+        <field name="evidence">Thử truy vết 1 lô thành phẩm</field>
+    </record>
+    <record id="question_san_xuat_07" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.6</field>
+        <field name="sequence">70</field>
+        <field name="name">Thay đổi trong sản xuất (đổi nguyên liệu, máy, thông số) có được xem xét, phê duyệt và lưu hồ sơ không?</field>
+        <field name="evidence">Phiếu thay đổi, người duyệt, kết quả kiểm tra sau thay đổi</field>
+    </record>
+    <record id="question_san_xuat_08" model="qms.audit.question">
+        <field name="process_id" ref="process_san_xuat" />
+        <field name="clause">8.5.1</field>
+        <field name="sequence">80</field>
+        <field name="name">Nhân viên có được giao việc phù hợp năng lực, có ma trận kỹ năng tại xưởng không?</field>
+        <field name="evidence">Ma trận kỹ năng, đối chiếu người đang đứng máy</field>
+    </record>
+    <record id="question_kiem_tra_01" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.6</field>
+        <field name="sequence">10</field>
+        <field name="name">Có kế hoạch kiểm tra ở các công đoạn (đầu vào, trong quá trình, cuối cùng) với tiêu chí chấp nhận rõ ràng không?</field>
+        <field name="evidence">Kế hoạch kiểm tra, tiêu chuẩn chấp nhận, mẫu chuẩn</field>
+    </record>
+    <record id="question_kiem_tra_02" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.6</field>
+        <field name="sequence">20</field>
+        <field name="name">Hồ sơ thông qua sản phẩm có ghi người có thẩm quyền thông qua và bằng chứng phù hợp tiêu chí không?</field>
+        <field name="evidence">Phiếu kiểm tra xuất xưởng, chữ ký người thông qua</field>
+    </record>
+    <record id="question_kiem_tra_03" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.7</field>
+        <field name="sequence">30</field>
+        <field name="name">Sản phẩm không phù hợp có được nhận biết, cách ly để tránh sử dụng hoặc giao nhầm không?</field>
+        <field name="evidence">Khu vực cách ly, nhãn hàng lỗi, sổ theo dõi</field>
+    </record>
+    <record id="question_kiem_tra_04" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.7</field>
+        <field name="sequence">40</field>
+        <field name="name">Cách xử lý hàng không phù hợp (sửa, làm lại, hạ cấp, hủy, nhân nhượng) có được quyết định bởi người có thẩm quyền và lưu hồ sơ không?</field>
+        <field name="evidence">Phiếu xử lý hàng lỗi, quyết định nhân nhượng có chấp thuận của khách hàng</field>
+    </record>
+    <record id="question_kiem_tra_05" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.7</field>
+        <field name="sequence">50</field>
+        <field name="name">Sản phẩm sau khi sửa hoặc làm lại có được kiểm tra lại không?</field>
+        <field name="evidence">Hồ sơ kiểm tra lại</field>
+    </record>
+    <record id="question_kiem_tra_06" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">9.1.3</field>
+        <field name="sequence">60</field>
+        <field name="name">Dữ liệu lỗi có được thống kê (Pareto, tỷ lệ lỗi theo công đoạn) để tìm cải tiến không?</field>
+        <field name="evidence">Báo cáo tỷ lệ lỗi tháng, biểu đồ Pareto</field>
+    </record>
+    <record id="question_kiem_tra_07" model="qms.audit.question">
+        <field name="process_id" ref="process_kiem_tra" />
+        <field name="clause">8.6</field>
+        <field name="sequence">70</field>
+        <field name="name">Khi phát hiện hàng lỗi đã giao cho khách, có cơ chế thu hồi hoặc thông báo không?</field>
+        <field name="evidence">Quy định thu hồi, trường hợp đã xảy ra</field>
+    </record>
+    <record id="question_kho_01" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.4</field>
+        <field name="sequence">10</field>
+        <field name="name">Nguyên liệu, bán thành phẩm, thành phẩm có được bảo quản đúng điều kiện (nhiệt độ, độ ẩm, chống va đập) không?</field>
+        <field name="evidence">Quan sát kho, phiếu theo dõi nhiệt độ – độ ẩm</field>
+    </record>
+    <record id="question_kho_02" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.4</field>
+        <field name="sequence">20</field>
+        <field name="name">Hàng có hạn dùng có được xuất theo nguyên tắc nhập trước xuất trước (FIFO/FEFO) không?</field>
+        <field name="evidence">Thẻ kho, nhãn ngày, kiểm tra ngẫu nhiên 3 mã hàng</field>
+    </record>
+    <record id="question_kho_03" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.2</field>
+        <field name="sequence">30</field>
+        <field name="name">Trạng thái hàng (chờ kiểm, đạt, không đạt) có được nhận biết rõ tại kho không?</field>
+        <field name="evidence">Nhãn trạng thái, khu vực phân tách</field>
+    </record>
+    <record id="question_kho_04" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.3</field>
+        <field name="sequence">40</field>
+        <field name="name">Tài sản của khách hàng (khuôn, nguyên liệu, bao bì do khách cấp) có được nhận biết, bảo quản và báo khách khi hư hỏng không?</field>
+        <field name="evidence">Danh sách tài sản khách hàng, biên bản giao nhận</field>
+    </record>
+    <record id="question_kho_05" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.5</field>
+        <field name="sequence">50</field>
+        <field name="name">Yêu cầu sau giao hàng (bảo hành, lắp đặt, hướng dẫn sử dụng) có được xác định và thực hiện không?</field>
+        <field name="evidence">Chính sách bảo hành, hồ sơ xử lý bảo hành</field>
+    </record>
+    <record id="question_kho_06" model="qms.audit.question">
+        <field name="process_id" ref="process_kho" />
+        <field name="clause">8.5.4</field>
+        <field name="sequence">60</field>
+        <field name="name">Đóng gói và vận chuyển có bảo đảm sản phẩm không hư hỏng đến tay khách hàng không?</field>
+        <field name="evidence">Quy cách đóng gói, khiếu nại do vận chuyển</field>
+    </record>
+    <record id="question_thiet_bi_01" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.5</field>
+        <field name="sequence">10</field>
+        <field name="name">Thiết bị đo dùng để chấp nhận sản phẩm có danh sách, được hiệu chuẩn hoặc kiểm tra định kỳ và còn hạn không?</field>
+        <field name="evidence">Danh sách thiết bị đo, giấy chứng nhận hiệu chuẩn, tem hạn tại thiết bị</field>
+    </record>
+    <record id="question_thiet_bi_02" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.5</field>
+        <field name="sequence">20</field>
+        <field name="name">Hiệu chuẩn có liên kết chuẩn đo lường quốc gia hoặc quốc tế không? Kết quả có được xem xét so với dung sai sử dụng không?</field>
+        <field name="evidence">Giấy chứng nhận hiệu chuẩn, ghi chép xác nhận sau hiệu chuẩn</field>
+    </record>
+    <record id="question_thiet_bi_03" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.5</field>
+        <field name="sequence">30</field>
+        <field name="name">Khi phát hiện thiết bị đo sai, doanh nghiệp có đánh giá lại các kết quả đo trước đó không?</field>
+        <field name="evidence">Hồ sơ thiết bị đo hỏng, đánh giá ảnh hưởng</field>
+    </record>
+    <record id="question_thiet_bi_04" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.3</field>
+        <field name="sequence">40</field>
+        <field name="name">Máy móc chính có kế hoạch bảo trì phòng ngừa và được thực hiện đúng kế hoạch không?</field>
+        <field name="evidence">Kế hoạch bảo trì, phiếu bảo trì, tỷ lệ hoàn thành</field>
+    </record>
+    <record id="question_thiet_bi_05" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.3</field>
+        <field name="sequence">50</field>
+        <field name="name">Sự cố máy có được ghi nhận, phân tích nguyên nhân và theo dõi thời gian dừng máy không?</field>
+        <field name="evidence">Sổ sự cố, chỉ số dừng máy</field>
+    </record>
+    <record id="question_thiet_bi_06" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.4</field>
+        <field name="sequence">60</field>
+        <field name="name">Môi trường làm việc (ánh sáng, nhiệt độ, vệ sinh, 5S) có phù hợp yêu cầu sản phẩm không?</field>
+        <field name="evidence">Quan sát hiện trường, kết quả đánh giá 5S</field>
+    </record>
+    <record id="question_thiet_bi_07" model="qms.audit.question">
+        <field name="process_id" ref="process_thiet_bi" />
+        <field name="clause">7.1.3</field>
+        <field name="sequence">70</field>
+        <field name="name">Đồ gá, khuôn, dụng cụ có được quản lý tuổi thọ và kiểm tra trước khi dùng không?</field>
+        <field name="evidence">Danh sách khuôn – đồ gá, số lần dùng, phiếu kiểm tra</field>
+    </record>
+    <record id="question_nhan_su_01" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.2</field>
+        <field name="sequence">10</field>
+        <field name="name">Yêu cầu năng lực cho từng vị trí ảnh hưởng đến chất lượng có được xác định (học vấn, đào tạo, kinh nghiệm) không?</field>
+        <field name="evidence">Mô tả công việc, tiêu chuẩn năng lực</field>
+    </record>
+    <record id="question_nhan_su_02" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.2</field>
+        <field name="sequence">20</field>
+        <field name="name">Có kế hoạch đào tạo năm và hồ sơ đào tạo cho người mới, người chuyển vị trí không?</field>
+        <field name="evidence">Kế hoạch đào tạo, hồ sơ 3 nhân viên mới</field>
+    </record>
+    <record id="question_nhan_su_03" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.2</field>
+        <field name="sequence">30</field>
+        <field name="name">Hiệu quả đào tạo có được đánh giá (kiểm tra tay nghề, theo dõi lỗi sau đào tạo) không?</field>
+        <field name="evidence">Phiếu đánh giá sau đào tạo</field>
+    </record>
+    <record id="question_nhan_su_04" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.2</field>
+        <field name="sequence">40</field>
+        <field name="name">Nhân viên vận hành quá trình đặc biệt (hàn, kiểm tra không phá hủy…) có chứng chỉ còn hiệu lực không?</field>
+        <field name="evidence">Chứng chỉ, hạn hiệu lực</field>
+    </record>
+    <record id="question_nhan_su_05" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.3</field>
+        <field name="sequence">50</field>
+        <field name="name">Nhân viên có biết chính sách, mục tiêu chất lượng liên quan đến công việc của mình và hậu quả khi không tuân thủ không?</field>
+        <field name="evidence">Phỏng vấn 3 nhân viên ở các bộ phận</field>
+    </record>
+    <record id="question_nhan_su_06" model="qms.audit.question">
+        <field name="process_id" ref="process_nhan_su" />
+        <field name="clause">7.4</field>
+        <field name="sequence">60</field>
+        <field name="name">Thông tin chất lượng nội bộ (họp giao ca, bảng tin, thông báo lỗi) được truyền đạt thế nào, ai chịu trách nhiệm?</field>
+        <field name="evidence">Biên bản họp giao ca, bảng tin chất lượng</field>
+    </record>
+    <record id="question_tai_lieu_01" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.2</field>
+        <field name="sequence">10</field>
+        <field name="name">Tài liệu có được xem xét và phê duyệt trước khi ban hành, có mã, lần ban hành, ngày hiệu lực không?</field>
+        <field name="evidence">Danh mục tài liệu, 3 tài liệu mẫu</field>
+    </record>
+    <record id="question_tai_lieu_02" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.3</field>
+        <field name="sequence">20</field>
+        <field name="name">Tài liệu lỗi thời có được thu hồi hoặc đánh dấu để tránh dùng nhầm không?</field>
+        <field name="evidence">Kiểm tra ngẫu nhiên tại xưởng, sổ thu hồi</field>
+    </record>
+    <record id="question_tai_lieu_03" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.3</field>
+        <field name="sequence">30</field>
+        <field name="name">Tài liệu bên ngoài (tiêu chuẩn, bản vẽ khách hàng, quy chuẩn) có được nhận biết và kiểm soát phiên bản không?</field>
+        <field name="evidence">Danh mục tài liệu bên ngoài, phiên bản đang dùng</field>
+    </record>
+    <record id="question_tai_lieu_04" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.3</field>
+        <field name="sequence">40</field>
+        <field name="name">Hồ sơ có quy định thời gian lưu, nơi lưu, cách bảo vệ và hủy không?</field>
+        <field name="evidence">Bảng kiểm soát hồ sơ, khu lưu trữ</field>
+    </record>
+    <record id="question_tai_lieu_05" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.3</field>
+        <field name="sequence">50</field>
+        <field name="name">Dữ liệu điện tử có được sao lưu và phân quyền truy cập không?</field>
+        <field name="evidence">Quy định sao lưu, lần sao lưu gần nhất</field>
+    </record>
+    <record id="question_tai_lieu_06" model="qms.audit.question">
+        <field name="process_id" ref="process_tai_lieu" />
+        <field name="clause">7.5.1</field>
+        <field name="sequence">60</field>
+        <field name="name">Hệ thống tài liệu có đủ để vận hành nhất quán các quá trình mà không quá rườm rà không?</field>
+        <field name="evidence">Đối chiếu sơ đồ quá trình với danh mục tài liệu</field>
+    </record>
+    <record id="question_cai_tien_01" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.1.1</field>
+        <field name="sequence">10</field>
+        <field name="name">Doanh nghiệp đã xác định cần theo dõi, đo lường gì, bằng phương pháp nào, khi nào phân tích kết quả chưa?</field>
+        <field name="evidence">Bảng chỉ số, báo cáo tháng</field>
+    </record>
+    <record id="question_cai_tien_02" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.1.3</field>
+        <field name="sequence">20</field>
+        <field name="name">Kết quả phân tích dữ liệu có được dùng để đánh giá hiệu lực hệ thống và nhu cầu cải tiến không?</field>
+        <field name="evidence">Báo cáo phân tích, quyết định cải tiến</field>
+    </record>
+    <record id="question_cai_tien_03" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.2</field>
+        <field name="sequence">30</field>
+        <field name="name">Có chương trình đánh giá nội bộ năm bao phủ các quá trình và điều khoản, xét tầm quan trọng và kết quả đánh giá trước không?</field>
+        <field name="evidence">Chương trình đánh giá năm, độ phủ điều khoản</field>
+    </record>
+    <record id="question_cai_tien_04" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.2</field>
+        <field name="sequence">40</field>
+        <field name="name">Đánh giá viên nội bộ có được đào tạo và không đánh giá chính công việc của mình không?</field>
+        <field name="evidence">Danh sách đánh giá viên, chứng chỉ, phân công</field>
+    </record>
+    <record id="question_cai_tien_05" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.2</field>
+        <field name="sequence">50</field>
+        <field name="name">Phát hiện đánh giá có được báo cáo cho lãnh đạo liên quan và có hành động khắc phục kịp thời không?</field>
+        <field name="evidence">Báo cáo đánh giá, phiếu KPH, thời gian đóng</field>
+    </record>
+    <record id="question_cai_tien_06" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">9.3</field>
+        <field name="sequence">60</field>
+        <field name="name">Xem xét của lãnh đạo có được thực hiện định kỳ với đủ đầu vào theo 9.3.2 và đầu ra là quyết định cụ thể không?</field>
+        <field name="evidence">Biên bản xem xét lãnh đạo gần nhất</field>
+    </record>
+    <record id="question_cai_tien_07" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">10.2</field>
+        <field name="sequence">70</field>
+        <field name="name">Với mỗi sự không phù hợp, nguyên nhân gốc có được phân tích (5 Why, xương cá) chứ không chỉ sửa hiện tượng không?</field>
+        <field name="evidence">3 phiếu KPH đã đóng</field>
+    </record>
+    <record id="question_cai_tien_08" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">10.2</field>
+        <field name="sequence">80</field>
+        <field name="name">Hiệu lực của hành động khắc phục có được kiểm tra sau một thời gian, bằng dữ liệu cụ thể không?</field>
+        <field name="evidence">Ghi chép kiểm tra hiệu lực, dữ liệu trước – sau</field>
+    </record>
+    <record id="question_cai_tien_09" model="qms.audit.question">
+        <field name="process_id" ref="process_cai_tien" />
+        <field name="clause">10.3</field>
+        <field name="sequence">90</field>
+        <field name="name">Có bằng chứng cải tiến thường xuyên (dự án cải tiến, Kaizen, giảm lỗi) trong năm không?</field>
+        <field name="evidence">Danh sách dự án cải tiến, kết quả</field>
+    </record>
+</odoo>

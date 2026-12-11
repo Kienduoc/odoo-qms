@@ -1,0 +1,27 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* document_page_work_instruction
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 23:57+0000\n"
+"PO-Revision-Date: 2026-12-10 23:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: document_page_work_instruction
+#: model:ir.actions.act_window,name:document_page_work_instruction.work_instructions_action
+#: model:ir.ui.menu,name:document_page_work_instruction.menu_mgmtsystem_manuals_work_instructions
+msgid "Work Instructions"
+msgstr "Hướng dẫn công việc"
+
+#. module: document_page_work_instruction
+#: model_terms:ir.actions.act_window,help:document_page_work_instruction.work_instructions_action
+msgid "Work instructions of your management system."
+msgstr "Các hướng dẫn công việc của hệ thống quản lý."
