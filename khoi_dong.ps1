@@ -72,13 +72,33 @@ if ($LASTEXITCODE -ne 0) { Dung "Cai module that bai. Chup man hinh phan loi phi
 
 # 5. May chu Odoo
 Buoc "Khoi dong Odoo"
+# Chon cong: giu cong cu neu Odoo ISO da chay, neu khong lay cong trong dau tien tu 8069
+# (tranh trung voi Odoo khac dang chay tren may).
+function CongDangDung($p) {
+    $c = New-Object System.Net.Sockets.TcpClient
+    try { $c.Connect('127.0.0.1', $p); $c.Close(); return $true } catch { return $false }
+}
+$port = $null
+$cur = docker compose port odoo 8069 2>$null | Select-Object -First 1
+if ($LASTEXITCODE -eq 0 -and $cur -match ':(\d+)\s*$') { $port = [int]$Matches[1] }
+if (-not $port) {
+    foreach ($p in 8069..8079) { if (-not (CongDangDung $p)) { $port = $p; break } }
+}
+if (-not $port) { Dung "Cac cong 8069-8079 deu dang bi dung." }
+if ($port -ne 8069) { Write-Host "Cong 8069 dang co chuong trinh khac (vi du mot Odoo khac). He thong ISO dung cong $port." -ForegroundColor Yellow }
+Set-Content -Path '.env' -Value "ODOO_PORT=$port" -Encoding Ascii
+$env:ODOO_PORT = "$port"
 docker compose up -d odoo
+$url = "http://localhost:$port"
 $ok = $false
 for ($i = 0; $i -lt 90; $i++) {
-    try {
-        $r = Invoke-WebRequest -Uri 'http://localhost:8069/web/login' -UseBasicParsing -TimeoutSec 3
-        if ($r.StatusCode -eq 200) { $ok = $true; break }
-    } catch { }
+    $mine = docker compose port odoo 8069 2>$null | Select-Object -First 1
+    if ($LASTEXITCODE -eq 0 -and $mine -match ":$port\s*$") {
+        try {
+            $r = Invoke-WebRequest -Uri "$url/web/login" -UseBasicParsing -TimeoutSec 3
+            if ($r.StatusCode -eq 200) { $ok = $true; break }
+        } catch { }
+    }
     Start-Sleep -Seconds 2
 }
 if (-not $ok) { Dung "Odoo chua len. Chay 'docker compose logs odoo' va gui Claude phan cuoi." }
@@ -88,12 +108,12 @@ Buoc "Nap du lieu nha may gia lap"
 $py = Get-Command python -ErrorAction SilentlyContinue
 if (-not $py) { $py = Get-Command py -ErrorAction SilentlyContinue }
 if ($py) {
-    & $py.Source scripts\seed.py
+    & $py.Source scripts\seed.py --url $url
 } else {
     Write-Host "Khong thay Python, bo qua du lieu mau. He thong van dung duoc." -ForegroundColor Yellow
 }
 
 Write-Host ""
-Write-Host "XONG. Mo trinh duyet: http://localhost:8069" -ForegroundColor Green
+Write-Host "XONG. Mo trinh duyet: $url" -ForegroundColor Green
 Write-Host "Dang nhap: iso / demo  (quan tri: admin / admin)"
-Start-Process 'http://localhost:8069'
+Start-Process "$url/odoo"
