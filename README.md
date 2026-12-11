@@ -14,6 +14,12 @@ make seed    # nạp dữ liệu nhà máy giả lập (chỉ chạy một lần
 make test    # kiểm thử nghiệm thu, in ĐẠT/KHÔNG ĐẠT cho từng tiêu chí
 ```
 
+Trên **Windows** không cần bash hay make. Cài Docker Desktop, Git và Python, mở PowerShell trong thư mục `odoo-qms` rồi chạy:
+
+```
+powershell -ExecutionPolicy Bypass -File .\khoi_dong.ps1
+```
+
 Sau đó mở http://localhost:8069. Các tài khoản mẫu đều dùng mật khẩu `demo`. Tài khoản quản trị là `admin` / `admin`.
 
 | Đăng nhập | Vai trò | Quyền chính |
