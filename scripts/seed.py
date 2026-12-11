@@ -51,6 +51,7 @@ if call("ir.config_parameter", "get_param", "qms.seeded"):
     sys.exit("CSDL đã có dữ liệu mẫu (qms.seeded). Muốn nạp lại: make reset up seed")
 
 # ---------------------------------------------------------------- công ty, người dùng
+print("1/7 Công ty và người dùng...", flush=True)
 company_id = call("res.company", "search", [], limit=1)[0]
 write("res.company", company_id, {"name": "Công ty CP Sản xuất Mẫu (dữ liệu giả lập)", "city": "Hưng Yên"})
 write("res.users", UID, {"name": "Quản trị hệ thống", "lang": "vi_VN", "tz": "Asia/Ho_Chi_Minh"})
@@ -82,6 +83,7 @@ SYSTEM = ref("mgmtsystem_quality.system_quality")
 write("mgmtsystem.system", SYSTEM, {"name": "ISO 9001:2015 – Nhà máy"})
 
 # ---------------------------------------------------------------- tài liệu
+print("2/7 Sổ tay, quy trình, hướng dẫn...", flush=True)
 CAT_MANUAL = ref("document_page_quality_manual.document_page_quality_manual")
 CAT_PROC = ref("document_page_procedure.document_page_group_procedure")
 CAT_WI = ref("document_page_work_instruction.document_page_group_work_instructions")
@@ -171,6 +173,7 @@ def action(name, kind, user, deadline, desc, prio="1"):
 
 
 # ---------------------------------------------------------------- đánh giá nội bộ
+print("3/7 Đánh giá nội bộ...", flush=True)
 Q = lambda code: ref(f"qms_nha_may.process_{code}")  # noqa: E731
 
 audit1 = create("mgmtsystem.audit", {
@@ -189,15 +192,15 @@ lines = call("mgmtsystem.verification.line", "search_read", [("audit_id", "=", a
 # Đánh dấu phù hợp toàn bộ, trừ các câu sinh ra phát hiện
 FAIL = {"thiet_bi": 1, "tai_lieu": 2, "mua_hang": 1, "nhan_su": 3}
 proc_ids = {c: Q(c) for c in FAIL}
-seen = {}
+seen, ok_ids, nok_ids = {}, [], []
 for ln in lines:
     pid = ln["process_id"][0] if ln["process_id"] else None
     seen[pid] = seen.get(pid, 0) + 1
     code = next((c for c, i in proc_ids.items() if i == pid), None)
-    if code and seen[pid] == FAIL[code]:
-        write("mgmtsystem.verification.line", ln["id"], {"is_conformed": False, "comments": "Không phù hợp – xem phiếu KPH"})
-    else:
-        write("mgmtsystem.verification.line", ln["id"], {"is_conformed": True, "comments": "Đạt"})
+    (nok_ids if code and seen[pid] == FAIL[code] else ok_ids).append(ln["id"])
+# ghi theo lô: 2 lần gọi thay vì 72
+write("mgmtsystem.verification.line", nok_ids, {"is_conformed": False, "comments": "Không phù hợp – xem phiếu KPH"})
+write("mgmtsystem.verification.line", ok_ids, {"is_conformed": True, "comments": "Đạt"})
 
 audit2 = create("mgmtsystem.audit", {
     "name": "Đánh giá nội bộ đợt 2/2026 – Sản xuất, Kho, Thiết bị",
@@ -209,6 +212,7 @@ audit2 = create("mgmtsystem.audit", {
 call("mgmtsystem.audit", "action_load_questions", [audit2])
 
 # ---------------------------------------------------------------- sự không phù hợp
+print("4/7 Sự không phù hợp và hành động...", flush=True)
 ST = {k: ref(f"mgmtsystem_nonconformity.stage_{k}") for k in ("draft", "analysis", "pending", "open", "done", "cancel")}
 ORI = {k: ref(f"mgmtsystem_nonconformity.nc_origin_{k}") for k in ("internal_audit", "external_client", "qc", "process")}
 SEV = {k: ref(f"mgmtsystem_nonconformity.nonconformity_severity_{k}") for k in ("maj", "min")}
@@ -308,6 +312,7 @@ call("mgmtsystem.audit", "button_close", [audit1])
 write("mgmtsystem.action", [a8], {"stage_id": STAGE_A["open"]})
 
 # ---------------------------------------------------------------- rủi ro và cơ hội
+print("5/7 Rủi ro và cơ hội...", flush=True)
 PR = {i: ref(f"qms_nha_may.prob_{i}") for i in range(1, 6)}
 SV = {i: ref(f"qms_nha_may.sev_{i}") for i in range(1, 6)}
 RISKS = [
@@ -346,6 +351,7 @@ for kind, proc, name, ctx, p, s, treat, state, user, acts in RISKS:
     }))
 
 # ---------------------------------------------------------------- mục tiêu chất lượng
+print("6/7 Mục tiêu chất lượng...", flush=True)
 OBJ = [
     ("Tỷ lệ giao hàng đúng hạn", "Số đơn giao đúng hạn / tổng đơn", "%", "gte", 95, "ban_hang", "giamdoc",
      [93, 94, 96, 95, 97, 96, 95, 92, 96, 97, 98]),
@@ -370,6 +376,7 @@ for name, metric, unit, direction, target, proc, user, values in OBJ:
     }))
 
 # ---------------------------------------------------------------- xem xét của lãnh đạo
+print("7/7 Xem xét của lãnh đạo...", flush=True)
 review = create("mgmtsystem.review", {
     "name": "Xem xét của lãnh đạo năm 2026", "date": "2026-12-10 02:00:00", "system_id": SYSTEM,
     "user_ids": [(6, 0, [USERS["giamdoc"], USERS["iso"], USERS["xuong"], USERS["kho"]])],

@@ -108,7 +108,8 @@ Buoc "Nap du lieu nha may gia lap"
 $py = Get-Command python -ErrorAction SilentlyContinue
 if (-not $py) { $py = Get-Command py -ErrorAction SilentlyContinue }
 if ($py) {
-    & $py.Source scripts\seed.py --url $url
+    # 127.0.0.1 thay vi localhost: tren Windows, localhost thu IPv6 truoc, moi ket noi cham them ~2 giay
+    & $py.Source scripts\seed.py --url "http://127.0.0.1:$port"
 } else {
     Write-Host "Khong thay Python, bo qua du lieu mau. He thong van dung duoc." -ForegroundColor Yellow
 }
